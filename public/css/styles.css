@@ -1,0 +1,286 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+/* ------------------------------
+   Notas globales:
+   - Normalizamos márgenes y box-sizing para evitar inconsistencias entre navegadores.
+   - Establecemos la fuente y el color de fondo principal aquí.
+   - Cambia estos valores si quieres otra tipografía o color base.
+   ------------------------------ */
+
+/* ------------------------------
+   Header / navegación
+   - Contenedor superior que incluye el logo y el menú de navegación.
+   - `color` define el color por defecto de texto dentro del header (heredado por h1, enlaces, etc.)
+   - `background-color` del header se puede cambiar por un color de marca.
+   ------------------------------ */
+header {
+    background-color: #ffffff;
+    padding: 1rem;
+    color: rgb(0, 0, 0);
+}
+
+/* Contenedor de la navegación (logo + enlaces) */
+header nav {
+    display: flex;
+    /* No usar space-between: queremos que logo y menú estén pegados. */
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* Espaciado del h1 dentro del logo (si quieres ajustar separación con la imagen) */
+nav .logo h1 {
+    margin-left: 10px;
+}
+
+/* Lista horizontal de enlaces del menú */
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+/* Separación entre cada elemento del menú */
+nav ul li {
+    margin-left: 20px;
+}
+
+/* Enlaces de navegación agrupados
+   - `.enlaces-nav` se usa para controlar la fila de enlaces.
+   - `flex: 1` hace que la lista ocupe el espacio disponible entre el logo y el borde.
+   - `.inicio-sesion { margin-left: auto }` empuja ese ítem (y los siguientes) al extremo derecho
+     creando una separación automática entre enlaces principales y los de autenticación.
+*/
+.enlaces-nav {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    margin-left: 16px; /* separa el menú del logo */
+}
+
+.enlaces-nav .inicio-sesion {
+    margin-left: auto; /* empuja al extremo derecho */
+}
+
+/* Estilos para los enlaces del menú (color y quitar subrayado) */
+nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+/* ------------------------------
+   Sección destacado (antes llamada 'hero')
+   - Área visual principal con fondo grande y contenido centrado verticalmente.
+   - `height: 100vh` hace que ocupe la altura completa de la ventana.
+   - Si quieres que no ocupe toda la pantalla, cambia o elimina esa regla.
+   ------------------------------ */
+.destacado {
+    background-image: url('https://via.placeholder.com/1500');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2rem;
+}
+
+/* Título grande dentro del destacado */
+.destacado h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Texto de apoyo en el destacado */
+.destacado p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Campo de búsqueda dentro del destacado (estético) */
+.destacado input {
+    padding: 0.8rem;
+    width: 60%;
+    max-width: 500px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+}
+
+/* ------------------------------
+   Sección de exploración de productos
+   - Contenedor principal que muestra las categorías/productos destacados.
+   ------------------------------ */
+.explore {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+/* Subtítulo de la sección de exploración */
+.explore h3 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Grid de categorías/productos */
+.categorias-productos {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+}
+
+/* Estilo por cada tarjeta de categoría */
+.categorias-productos .categoria {
+    text-align: center;
+}
+
+/* Imagen dentro de cada categoría: ocupa todo el ancho del contenedor */
+.categorias-productos .categoria img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Nombre / etiqueta de la categoría */
+.categorias-productos .categoria p {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* ------------------------------
+   Sección de oferta/promoción
+   - Área para mostrar promociones y llamadas a la acción.
+   ------------------------------ */
+.oferta {
+    background-color: #fef2d1;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Título de la oferta */
+.oferta h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Descripción breve de la oferta */
+.oferta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Botones de llamada a la acción dentro de la oferta */
+.oferta button {
+    background-color: #3b82f6;
+    color: white;
+    padding: 1rem 2rem;
+    margin: 1rem;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+/* ------------------------------
+   Footer (pie de página)
+   - Contiene información de contacto, enlaces y redes sociales.
+   - Usamos `display: flex` para distribuir las columnas y `flex-wrap` para que sean responsivas.
+   ------------------------------ */
+footer {
+    background-color: #3b82f6;
+    padding: 2rem 1rem;
+    color: white;
+    text-align: center;
+}
+
+/* Contenido del footer: columnas con espacio entre ellas */
+footer .contenido-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Margen interno de cada columna del footer */
+footer .contenido-footer div {
+    margin: 1rem;
+}
+
+/* Listas del footer sin viñetas */
+footer .contenido-footer ul {
+    list-style: none;
+}
+
+/* Enlaces del footer: color blanco por defecto */
+footer .contenido-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ------------------------------
+   Responsiveness (media queries)
+   - Ajustes para pantallas más pequeñas: 768px y 480px.
+   - Aquí reducimos columnas, tamaños de texto y la disposición del footer.
+   ------------------------------ */
+@media (max-width: 768px) {
+    .categorias-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destacado h2 {
+        font-size: 2.5rem;
+    }
+
+    .destacado input {
+        width: 80%;
+    }
+
+    /* En móviles, apilar las columnas del footer verticalmente */
+    footer .contenido-footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .destacado h2 {
+        font-size: 2rem;
+    }
+
+    .categorias-productos {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contenedor del logo: alinea la imagen y el título de la marca en una fila */
+.logo .marca {
+    display: inline-flex;      /* alinea en fila */
+    align-items: center;       /* centra verticalmente */
+    gap: 0.6rem;               /* espacio entre imagen y texto */
+    text-decoration: none;     /* si es enlace, quitar subrayado */
+    color: inherit;            /* mantener color heredado del header */
+}
+
+/* Tamaño de la imagen del logo: ajusta según necesites */
+.imagen-logo {
+    width: 40px;               /* tamaño inicial */
+    height: auto;
+    display: block;
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .imagen-logo {
+        width: 32px;
+    }
+    .logo h1 {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!--
+  Documento: index.html
+  Propósito: Página principal estática para la aplicación PaintCo.
+-->
+<html lang="es">
+
+<head>
+    <!--
+      Metadatos importantes:
+      - charset: define la codificación de caracteres (UTF-8 recomendado)
+      - viewport: hace que la página sea responsive en móviles
+      - title: texto que aparece en la pestaña del navegador
+      - link: referencia al archivo CSS principal
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paints - Página de Inicio</title>
+    <!-- Enlaza el archivo de estilos (asegúrate que la ruta y el nombre coincidan) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<>
+    <!--
+      Header / navegación principal:
+      Contiene el logo y los enlaces de navegación principales.
+      Puedes convertir los <a href="#"> en rutas reales cuando implementes el router.
+    -->
+    <header>
+        <nav>
+            <!-- Contenedor del logo del sitio -->
+            <div class="logo">
+                <a href="/" class="marca">
+                    <img src="assets/images/logo.png" alt="Logo Paints" class="imagen-logo">
+                    <h1>Paints</h1>
+                </a>
+            </div>
+            <!-- Lista de enlaces de navegación. Se pueden ocultar o convertir en un menú móvil -->
+            <ul class="enlaces-nav">
+                <li class="categoria-nav"><a href="#">Catálogo</a></li>
+                <li class="categoria-nav"><a href="#">Cotizaciones</a></li>
+                <li class="categoria-nav"><a href="#">Ubicar Tienda</a></li>
+                <li class="categoria-nav"><a href="#">Contacto</a></li>
+                <!-- Marca este <li> como inicio del bloque de autenticación -->
+                <li class="inicio-sesion"><a href="#">Iniciar Sesión</a></li>
+                <li class="categoria-nav"><a href="#">Registrarse</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--
+      Sección "hero": área destacada en la parte superior de la página.
+      Ideal para un mensaje comercial y un buscador rápido.
+    -->
+    <section class="destacado">
+        <div class="contenido-destacado">
+            <!-- Título principal de la sección hero -->
+            <h2>Transforma tu espacio con nuestras pinturas premium</h2>
+            <!-- Texto de apoyo -->
+            <p>Encuentra el color o herramienta perfecta para tu próximo proyecto.</p>
+            <!-- Campo de búsqueda: actualmente solo es visual, necesitarás JS/backend para buscar -->
+            <input type="text" placeholder="Buscar pinturas, brochas, etc." />
+        </div>
+    </section>
+
+    <!--
+      Sección de exploración de productos:
+      Mostrar categorías o colecciones destacadas.
+      Cada .category puede enlazar a una página de categoría.
+    -->
+    <section class="explore">
+        <h3>Explora nuestros productos</h3>
+        <div class="categorias-productos">
+            <!-- Categoria: Pinturas interiores -->
+            <div class="categoria">
+                <!-- Imagen de ejemplo. Reemplaza por imágenes locales o del CDN cuando estén disponibles -->
+                <img src="https://via.placeholder.com/200" alt="Pinturas interiores">
+                <p>Pinturas interiores</p>
+            </div>
+            <!-- Categoria: Pinturas exteriores -->
+            <div class="categoria">
+                <img src="https://via.placeholder.com/200" alt="Pinturas exteriores">
+                <p>Pinturas exteriores</p>
+            </div>
+            <!-- Categoria: Primers (primeros/primers) -->
+            <div class="categoria">
+                <img src="https://via.placeholder.com/200" alt="Primeros">
+                <p>Primeros</p>
+            </div>
+            <!-- Categoria: Brochas y rodillos -->
+            <div class="categoria">
+                <img src="https://via.placeholder.com/200" alt="Brochas y rodillos">
+                <p>Brochas y rodillos</p>
+            </div>
+            <!-- Categoria: Herramientas -->
+            <div class="categoria">
+                <img src="https://via.placeholder.com/200" alt="Herramientas para pintar">
+                <p>Herramientas para pintar</p>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      Sección de promociones/ventas:
+      Ideal para banners de temporada o llamadas a la acción.
+    -->
+    <section class="oferta">
+        <div class="contenido-oferta">
+            <h3>¡Venta de verano: 20% de descuento en todas las pinturas exteriores!</h3>
+            <p>Envío gratis en pedidos superiores a Q50.</p>
+            <!-- Botones de llamada a la acción. Añadir enlaces o handlers JS según sea necesario -->
+            <button>Explorar nuestro catálogo</button>
+            <button>Obtener una cotización gratuita</button>
+        </div>
+    </section>
+
+    <!--
+      Footer: información de contacto, localizador de tiendas, enlaces de la compañía y redes sociales.
+      Mantén la información actualizada y enlaza las rutas reales cuando estén disponibles.
+    -->
+    <footer>
+        <div class="contenido-footer">
+            <!-- Información de contacto -->
+            <div class="info-contacto">
+                <h4>Contacto</h4>
+                <p>Teléfono: (123) 456-7890</p>
+                <p>Email: soporte@paintco.com</p>
+            </div>
+            <!-- Enlace al localizador de tiendas -->
+            <div class="localizador-tiendas">
+                <h4>Ubica una tienda</h4>
+                <a href="#">Encontrar una tienda cerca de ti</a>
+            </div>
+            <!-- Información corporativa -->
+            <div class="company-info">
+                <h4>Compañía</h4>
+                <ul>
+                    <li><a href="#">Acerca de nosotros</a></li>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                </ul>
+            </div>
+            <!-- Enlaces a redes sociales (placeholder) -->
+            <div class="social-media">
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enlaza el script principal. Asegúrate que exista en public/js/main.js -->
+    <!--  <script src="js/main.js"></script> -->
+</body>
+
+</html>

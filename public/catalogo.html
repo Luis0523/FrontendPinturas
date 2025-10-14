@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Metadatos básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos - PaintCo</title>
+    <!-- Estilos globales (aplican a toda la web) -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos específicos del catálogo (sobrescriben/añaden al global) -->
+    <link rel="stylesheet" href="css/catalogo.css">
+    <!-- Material Icons: tipografías de iconos de Google para mostrar iconos en la UI -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / navegación principal -->
+    <header>
+        <nav>
+            <!-- Logo + nombre de la marca: enlace a la página principal -->
+            <div class="logo">
+                <a href="index.html" class="marca">
+                    <img src="assets/images/logo.png" alt="Logo Paints" class="imagen-logo">
+                    <h1>Paints</h1>
+                </a>
+            </div>
+
+            <!-- Enlaces principales de navegación -->
+            <ul class="enlaces-nav">
+                <li class="categoria-nav"><a href="index.html">Inicio</a></li>
+                <li class="categoria-nav"><a href="#">Tiendas</a></li>
+                <li class="categoria-nav"><a href="#">Sobre Nosotros</a></li>
+                <li class="categoria-nav"><a href="#">Contacto</a></li>
+            </ul>
+
+            <!-- Menú derecho con iconos (búsqueda, carrito, perfil).
+                 Estos son solo visuales; puedes añadir listeners en JS para hacerlos funcionales. -->
+            <div class="menu-derecha">
+                <span class="material-icons">search</span>
+                <span class="material-icons">shopping_cart</span>
+                <span class="material-icons">person</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección de Filtros: permite al usuario filtrar productos por categoría, marca, precio o descuento.
+         Actualmente los inputs son estáticos (sin comportamiento JS). Puedes enchufar eventos para
+         filtrar dinámicamente el listado de productos. -->
+    <section class="filtros">
+        <div class="contenedor-filtros">
+            <h2>Filtrar por</h2>
+            <div class="categoria-filtro">
+                <h3>Categoría</h3>
+                <label><input type="checkbox"> Pintura Interior</label><br>
+                <label><input type="checkbox"> Pintura Exterior</label><br>
+                <label><input type="checkbox"> Brochas</label><br>
+                <label><input type="checkbox"> Rodillos</label><br>
+                <label><input type="checkbox"> Bandejas</label><br>
+            </div>
+            <div class="marca-filtro">
+                <h3>Marca</h3>
+                <label><input type="checkbox"> PaintCo</label><br>
+                <label><input type="checkbox"> Marca A</label><br>
+                <label><input type="checkbox"> Marca B</label><br>
+                <label><input type="checkbox"> Marca C</label><br>
+            </div>
+            <div class="rango-precio">
+                <h3>Rango de Precio</h3>
+                <input type="range" min="0" max="200" step="1">
+            </div>
+            <div class="descuento-filtro">
+                <h3>Descuento</h3>
+                <label><input type="radio"> 10% o más</label><br>
+                <label><input type="radio"> 25% o más</label><br>
+                <label><input type="radio"> 50% o más</label><br>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Productos: aquí se renderizan las tarjetas dinámicamente desde js/main.js -->
+    <section class="productos">
+        <h2>Pinturas y Accesorios</h2>
+        <div class="grid-productos">
+            <!-- Aquí se mostrarán las tarjetas de productos (generadas por JavaScript) -->
+        </div>
+    </section>
+
+    <!-- Footer: información de contacto y enlaces secundarios -->
+    <footer>
+        <div class="contenido-footer">
+            <p>&copy; 2025 Paints</p>
+        </div>
+    </footer>
+
+    <!-- Script principal: genera las tarjetas de producto dinámicamente y maneja la UI básica -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
